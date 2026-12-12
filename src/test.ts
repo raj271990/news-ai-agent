@@ -1,6 +1,6 @@
 import { newsAgent } from "./index.js";
 
-newsAgent("what are top 10 news headlines for Canada")
+newsAgent("what are top 10 news headlines for Canada in tech")
     .then(result => {
         console.log(result.text);
         //console.log(JSON.stringify(result.toolResults, null, 2));

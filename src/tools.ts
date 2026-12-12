@@ -19,9 +19,10 @@ export const newsTool = tool({
         lang: z.string().describe("2-letter code of the language to be used to provide top news headlines. default value en"),
         max: z.string().describe("maximum number of top news headlines to retrieve. default value 10.")
     }),
-    execute: async function ({ country, lang, max }) {
+    execute: async function ({ country, category, lang, max }) {
         const params = new URLSearchParams({
             country,
+            category,
             lang,
             max,
             apikey
